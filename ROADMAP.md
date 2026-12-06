@@ -5,12 +5,35 @@ Commercial license available
 © Code 2020–2026 Miroslav Šotek. All rights reserved.
 ORCID: 0009-0009-3560-0851
 Contact: www.anulum.li | protoscience@anulum.li
-SCPN-QC-AD — repository construction preview
+SCPN-QC-AD — repository foundation
 -->
-# Construction sequence
 
-Differentiate a named device-model objective in the existing native and Python profiles. Keep the residual and the derivative in the same unit and frame.
+# Roadmap
 
-Use central differences across a convergence range and parameter shift only where valid. Refuse unidentifiable or non-differentiable parameters; expose reference error, not just backend agreement.
+## Current foundation
 
-Install the candidate outside the source tree, verify a real consumer and exercise withdrawal before proposing an independent release.
+**Being qualified:**
+- repository identity and legal texts;
+- architecture and governance;
+- native documentation;
+- dedicated validation tools.
+
+**Domain capabilities and claims:** empty.
+
+## Capability milestones
+
+1. **Finite differences and parameter shift** with independent checks.
+2. **Custom, implicit and Wirtinger derivatives** and the register of unsuitable scenarios.
+3. **Vectorised evaluation and optimisers,** with parity against SCPN Quantum Control at a pinned release.
+
+**Enrolled with every implementation change:**
+- strict native typing and linting;
+- native documentation;
+- meaningful statement and branch coverage;
+- affected boundary tests and benchmarks.
+
+**Requires its own evidence and explicit approval:**
+- moving any source from SCPN Quantum Control;
+- public activation and release.
+
+No availability date is promised. No performance or productivity gain is promised either.

@@ -1,12 +1,19 @@
 {
-  "title": "SCPN-QC-AD",
-  "description": "Automatic differentiation of supported classical and quantum programs, native transform rules, gradient transport and independent derivative checks.",
   "creators": [
     {
+      "affiliation": "ANULUM",
       "name": "Šotek, Miroslav",
       "orcid": "0009-0009-3560-0851"
     }
   ],
+  "description": "Architecture-only repository validation tooling and design for automatic differentiation of classical and quantum programs: finite differences, parameter shift, custom, implicit and Wirtinger derivatives, vectorised evaluation and independent derivative checks. No transform or record schema is released.",
+  "keywords": [
+    "automatic differentiation",
+    "parameter shift",
+    "quantum computing",
+    "gradient verification"
+  ],
   "license": "AGPL-3.0-or-later",
+  "title": "SCPN QC AD",
   "upload_type": "software"
 }
