@@ -17,6 +17,7 @@
   "datePublished": "2026-12-08",
   "description": "Architecture-only repository validation tooling and design for automatic differentiation of classical and quantum programs: finite differences, parameter shift, custom, implicit and Wirtinger derivatives, vectorised evaluation and independent derivative checks. No transform or record schema is released.",
   "developmentStatus": "https://www.repostatus.org/#concept",
+  "identifier": "https://doi.org/10.5281/zenodo.24981622",
   "issueTracker": "https://github.com/anulum/scpn-qc-ad/issues",
   "keywords": [
     "automatic differentiation",
