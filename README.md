@@ -33,6 +33,7 @@ SCPN QC AD is part of the **SCPN Quantum Computing Systems** group (SCPN-QUANTUM
 There is no differentiate or verify command, no registered record format, and no computed derivative or derivative check.
 
 **What does not exist yet:**
+
 - a differentiation transform or its CI;
 - a derivative result or check record;
 - a register of unsuitable scenarios;
@@ -62,6 +63,7 @@ There is no differentiate or verify command, no registered record format, and no
 **Downstream:** SCPN QC Sim, SCPN QC QNode and SCPN QC Control import it; differentiable-programming users outside the group can use it with NumPy alone.
 
 **Explicit non-claims and operating boundaries:**
+
 - Parameter shift is used only where its conditions hold; elsewhere the transform is refused, not approximated silently.
 - A non-differentiable or unidentifiable parameter is refused.
 - Agreement between two backends is not evidence of a correct derivative; the error against a reference is.
@@ -70,6 +72,7 @@ There is no differentiate or verify command, no registered record format, and no
 ## Current tooling
 
 Repository controls inspect:
+
 - metadata and source attribution;
 - workflows and dependency alignment;
 - native documentation and repository inventory;
@@ -92,6 +95,7 @@ None of the planned record schemas is registered or qualified by this foundation
 Read [Architecture](ARCHITECTURE.md), [support](SUPPORT.md), [security reporting](SECURITY.md) and [citation metadata](CITATION.cff).
 
 **Not claimed:**
+
 - a hosted service, released package or DOI;
 - a public CI status;
 - a computed derivative, a transform rule or a derivative check.
@@ -117,6 +121,7 @@ Source is licensed under [AGPL-3.0-or-later](LICENSE). A commercial licence is a
 </p>
 
 ## Text and data mining reservation
+
 The rightsholder, Miroslav Šotek (ANULUM), expressly reserves the use of the
 works in this repository for text and data mining, including the collection of
 this content for, and its use in, training, fine-tuning or evaluating machine

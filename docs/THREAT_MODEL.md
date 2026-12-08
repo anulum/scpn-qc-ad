@@ -23,11 +23,13 @@ Foundation qualification is in progress.
 ## Future domain inputs
 
 **Supplied data, with no authority.** The following inputs are treated strictly as supplied data:
+
 - programs and their parameter maps;
 - transform requests;
 - reference values.
 
 They grant no authority to:
+
 - differentiate a parameter declared non-differentiable;
 - use a transform outside its validity conditions;
 - report a derivative without its error.

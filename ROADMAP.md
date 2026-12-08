@@ -13,6 +13,7 @@ SCPN-QC-AD — repository foundation
 ## Current foundation
 
 **Being qualified:**
+
 - repository identity and legal texts;
 - architecture and governance;
 - native documentation;
@@ -27,12 +28,14 @@ SCPN-QC-AD — repository foundation
 3. **Vectorised evaluation and optimisers,** with parity against SCPN Quantum Control at a pinned release.
 
 **Enrolled with every implementation change:**
+
 - strict native typing and linting;
 - native documentation;
 - meaningful statement and branch coverage;
 - affected boundary tests and benchmarks.
 
 **Requires its own evidence and explicit approval:**
+
 - moving any source from SCPN Quantum Control;
 - public activation and release.
 

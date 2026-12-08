@@ -17,6 +17,7 @@ Derivatives are used by simulation, quantum nodes and control alike. Each comput
 ## Decision
 
 **What SCPN QC AD owns:**
+
 - differentiable program;
 - transform rule;
 - derivative result;
@@ -40,6 +41,7 @@ Derivatives are used by simulation, quantum nodes and control alike. Each comput
 **What it cannot qualify:** unimplemented schemas, checks or records.
 
 **Architectural consequences:**
+
 - Every derivative carries the transform and step that produced it.
 - Unsuitable scenarios are recorded and tested as refusals.
 - A dependency between the group's repositories is a pinned local release (a wheel and its digest), never a sibling path or an editable install, and it points one way only.
